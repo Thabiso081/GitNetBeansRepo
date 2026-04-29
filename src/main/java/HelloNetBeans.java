@@ -9,6 +9,6 @@
  */
 public class HelloNetBeans {
     public static void main(String[] args) {
-      System.out.println("Main branch version");
+      System.out.println("Original");
     }
 }
