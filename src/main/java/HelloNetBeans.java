@@ -9,6 +9,6 @@
  */
 public class HelloNetBeans {
     public static void main(String[] args) {
-      System.out.println("FROM MAIN BRANCH");
+        System.out.println("Resolved version: main + conflict-demo");
     }
 }
